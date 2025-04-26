@@ -14,6 +14,14 @@ function App() {
       <HeroSection />
 
       <div id="work" className="px-site w-full flex flex-col pb-32 lg:pb-40">
+
+      <CaseStudyTile
+          imgSrc="/docs-splash.png"
+          title="CEP Design System."
+          overline="Onboarding Flow"
+          target="cep-ds-cs"
+        />
+
         <CaseStudyTile
           imgSrc="/mc-thumb.png"
           title="Making it cheaper to acquire customers by simplifying an onboarding process."
