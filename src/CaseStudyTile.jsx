@@ -14,7 +14,7 @@ function CaseStudyTile({ imgSrc, title, overline, target }) {
         <div className="text-lg text-slate-950 font-semibold lg:text-xl 2xl:text-3xl 2xl:leading-normal">{title}</div>
         </div>
         <Link to={target}>
-          <Button text="Read case study" />
+          <Button text="View case study" />
         </Link>
       </div>
     </div>

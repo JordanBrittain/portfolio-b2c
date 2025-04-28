@@ -15,11 +15,26 @@ function App() {
 
       <div id="work" className="px-site w-full flex flex-col pb-32 lg:pb-40">
 
+      
       <CaseStudyTile
-          imgSrc="/docs-splash.png"
+          imgSrc="/reports-splash.png"
+          title="Reports"
+          overline="Reports Feature Design"
+          target="reports-cs"
+        />
+      
+      <CaseStudyTile
+          imgSrc="/cepds-thumb.png"
           title="CEP Design System."
           overline="Onboarding Flow"
           target="cep-ds-cs"
+        />
+
+<CaseStudyTile
+          imgSrc="/ia-thumb.png"
+          title="Increasing customer LTV through intuitive information architecture."
+          overline="Information Architecture"
+          target="information-architecture-cs"
         />
 
         <CaseStudyTile
@@ -29,12 +44,6 @@ function App() {
           target="meet-creation-cs"
         />
 
-        <CaseStudyTile
-          imgSrc="/ia-thumb.png"
-          title="Increasing customer LTV through intuitive information architecture."
-          overline="Information Architecture"
-          target="information-architecture-cs"
-        />
 
         <CaseStudyTile
           imgSrc="/ds-thumb.png"

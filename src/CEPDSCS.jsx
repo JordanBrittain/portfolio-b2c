@@ -24,6 +24,7 @@ function CEPDSCS() {
         copy={[
           "I was responsible for building both the Figma and code side of the design system. I was the most technical member of the UX team and was hired to handle this project specifically. Part of my role was also to teach the UX team how to use the system and eventually contribute to it, which they were by the later stages of the project.",
         ]}
+        chopped={true}
       />
 
       <TextSection
@@ -32,6 +33,7 @@ function CEPDSCS() {
           "This was a 0-to-1 project, and the existing design team leaned more on the UX side of things than the UI. They were struggling to fully leverage Figma and hand off designs to developers. As a result, the developed product often looked very different from the design team’s vision.",
           "Because this was a fast-moving project with a large amount of product being built, staying organized and establishing a system was critical. I was brought in to help the design team work more efficiently and to streamline the handoff process so developers could easily match the designs.",
         ]}
+        chopped={true}
       />
 
       <TextSection
@@ -39,6 +41,7 @@ function CEPDSCS() {
         copy={[
           "I began by designing the architecture of the system. This wasn’t my first time building a design system, so I already knew I wanted to follow an atomic structure. For the sake of clarity and documentation, I also diagrammed a rough plan to share with the team.",
         ]}
+        chopped={true}
       />
 
       <ContentSection
@@ -58,7 +61,6 @@ function CEPDSCS() {
           'After the architecture was agreed upon, I moved on to establishing tokens: typography, colors, and "dummy data."',
           "Dummy data might seem like an unusual place to start, but because the product was so data-heavy (full of tables and charts), creating realistic mockups was time-consuming. Building a dummy data repository in Figma allowed me to quickly populate components with realistic data as I built them.",
         ]}
-        chopped={true}
       />
 
       <ContentSection
@@ -80,7 +82,7 @@ function CEPDSCS() {
       />
 
       <ContentSection
-        style="single"
+        style="single-square"
         contentOne={{
           type: "image",
           source: "/group-colors-doc-application.png",
@@ -97,7 +99,6 @@ function CEPDSCS() {
           "After tokens were in a good place I moved on to documenting small components like buttons, text fields, and subcomponents of the tables. Then eventually moved on to larger components like modals and bar charts. This documentation served both developers and designers.",
           "As the documentation grew, it started to form a network. Documentation linked to other pieces of documentation, and the system evolved into a wiki-like resource. This made it easier for designers and developers to dig as deep as they needed.",
         ]}
-        chopped={true}
       />
 
       <ContentSection
@@ -129,11 +130,10 @@ function CEPDSCS() {
           "A large portion of our application was built using MUI, so I began building out MUI’s theme object, which centralizes styling for all components. Just like in Figma, I started with tokens and gradually built up to the styling for components.",
           "I staged the tokens and components in Storybook, which served both as a reference for developers and a guide for designers.",
         ]}
-        chopped={true}
       />
 
       <ContentSection
-        style="single"
+        style="single-square"
         contentOne={{
           type: "image",
           source: "/storybook.png",
@@ -150,7 +150,6 @@ function CEPDSCS() {
           "This made it incredibly easy for developers to match designs. A lot of times, all they had to do was simply pull in the pre-styled components from the system.",
           "While I tried to automate and systematize as much as possible, sometimes the dev team would get stuck. In those cases, I'd spin up my environment, mock it up, and hand off a code snippet to the developers.",
         ]}
-        chopped={true}
       />
 
       <ContentSection
@@ -171,6 +170,7 @@ function CEPDSCS() {
         }}
       />
 
+<div className="mb-14 lg:mb-20 2xl:mb-32">
       <TextSection
         title="Results"
         copy={[
@@ -178,8 +178,8 @@ function CEPDSCS() {
           "On the design side, the team is much more confident using and contributing to the system. This has made us faster, more consistent, and better aligned.",
           "On the engineering side, the first pass at building a feature based on the Figma designs is now much more accurate, which has cut down on back-and-forth and helps us ship significantly faster.",
         ]}
-        chopped={true}
       />
+      </div>
 
       <Footer />
     </PageContainer>

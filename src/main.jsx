@@ -8,6 +8,7 @@ import MCCS from "./MCCS";
 import IACS from "./IACS";
 import About from "./About";
 import CEPDSCS from "./CEPDSCS";
+import ReportsCS from "./ReportsCS";
 
 const router = createBrowserRouter([
   {
@@ -33,6 +34,10 @@ const router = createBrowserRouter([
   {
     path: "cep-ds-cs",
     element: <CEPDSCS />,
+  },
+  {
+    path: "reports-cs",
+    element: <ReportsCS />,
   },
 ]);
 
