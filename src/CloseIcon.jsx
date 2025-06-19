@@ -1,0 +1,9 @@
+function CloseIcon() {
+    return (
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="inheret" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 7.41L18.59 6L13 11.59L7.41 6L6 7.41L11.59 13L6 18.59L7.41 20L13 14.41L18.59 20L20 18.59L14.41 13L20 7.41Z"/>
+</svg>
+    );
+  }
+  
+  export default CloseIcon;

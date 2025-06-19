@@ -9,6 +9,7 @@ import IACS from "./IACS";
 import About from "./About";
 import CEPDSCS from "./CEPDSCS";
 import ReportsCS from "./ReportsCS";
+import ScheduleCS from "./ScheduleCS";
 
 const router = createBrowserRouter([
   {
@@ -38,6 +39,10 @@ const router = createBrowserRouter([
   {
     path: "reports-cs",
     element: <ReportsCS />,
+  },
+  {
+    path: "schedule-cs",
+    element: <ScheduleCS />,
   },
 ]);
 

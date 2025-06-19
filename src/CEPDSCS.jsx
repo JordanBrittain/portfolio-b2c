@@ -5,43 +5,33 @@ import TextSection from "./TextSection";
 import ContentSection from "./ContentSection";
 import Footer from "./Footer";
 import ScrollToTop from "./ScrollToTop";
+import CSDetailsSection from "./CSDetailsSection";
+import splashImage from './images/docs-splash.png';
 
 function CEPDSCS() {
   return (
     <PageContainer>
       <ScrollToTop />
       <Navigation />
+<CaseHero
+title={"Siemens: Design System"}
+overline={"Enterprise Software Design System"}
+subhead={"Creating a design system (both in Figma & code) for a 0-to-1 software product at Siemens."}
+image={splashImage}
+/>
 
-      <TextSection
-        title="Overview"
-        copy={[
-          "I created a design system (both in Figma & code) for a 0-to-1 software product we were building at Siemens.",
-        ]}
-      />
+<CSDetailsSection
+challenge={"We needed to build a very complex product very quickly, while maintaining a high standard for the UX and UI of the product."}
+goal={"Create a design system that is cheap & fast to build, and easy to use. Make the handoff between the design team and engineering team seamless."}
+role={"I was the lead designer on this project. Siemens hired me for this project specifically because of my technical background and experience with design systems."}
+/>
 
-      <TextSection
-        title="My Role"
-        copy={[
-          "I was responsible for building both the Figma and code side of the design system. I was the most technical member of the UX team and was hired to handle this project specifically. Part of my role was also to teach the UX team how to use the system and eventually contribute to it, which they were by the later stages of the project.",
-        ]}
-        chopped={true}
-      />
-
-      <TextSection
-        title="The Challenge"
-        copy={[
-          "This was a 0-to-1 project, and the existing design team leaned more on the UX side of things than the UI. They were struggling to fully leverage Figma and hand off designs to developers. As a result, the developed product often looked very different from the design team’s vision.",
-          "Because this was a fast-moving project with a large amount of product being built, staying organized and establishing a system was critical. I was brought in to help the design team work more efficiently and to streamline the handoff process so developers could easily match the designs.",
-        ]}
-        chopped={true}
-      />
 
       <TextSection
         title="Planning an Architecture"
         copy={[
           "I began by designing the architecture of the system. This wasn’t my first time building a design system, so I already knew I wanted to follow an atomic structure. For the sake of clarity and documentation, I also diagrammed a rough plan to share with the team.",
         ]}
-        chopped={true}
       />
 
       <ContentSection
@@ -50,8 +40,6 @@ function CEPDSCS() {
           type: "image",
           source: "/ds-architecture.png",
           alt: "N/A",
-          caption: true,
-          captionText: "architecture",
         }}
       />
 
@@ -96,7 +84,7 @@ function CEPDSCS() {
       <TextSection
         title="Creating a Network"
         copy={[
-          "After tokens were in a good place I moved on to documenting small components like buttons, text fields, and subcomponents of the tables. Then eventually moved on to larger components like modals and bar charts. This documentation served both developers and designers.",
+          "After tokens were in a good place I moved on to creating & documenting small components like buttons, text fields, and subcomponents of the tables. Then eventually moved on to larger components like modals and bar charts. This documentation served both developers and designers.",
           "As the documentation grew, it started to form a network. Documentation linked to other pieces of documentation, and the system evolved into a wiki-like resource. This made it easier for designers and developers to dig as deep as they needed.",
         ]}
       />
@@ -119,7 +107,7 @@ function CEPDSCS() {
           source: "/docs-splash.png",
           alt: "N/A",
           caption: true,
-          captionText: "lot’s of documentation.",
+          captionText: "Several pages of documentation.",
         }}
       />
 
@@ -139,7 +127,7 @@ function CEPDSCS() {
           source: "/storybook.png",
           alt: "N/A",
           caption: true,
-          captionText: "storybook",
+          captionText: "A page from our Storybook implementation.",
         }}
       />
 
@@ -159,14 +147,14 @@ function CEPDSCS() {
           source: "/bar-chart.png",
           alt: "N/A",
           caption: true,
-          captionText: "chart",
+          captionText: "The dev team needed some help with truncating the x-axis labels and putting them on an angle.",
         }}
         contentTwo={{
           type: "image",
           source: "/code-snippet.png",
           alt: "N/A",
           caption: true,
-          captionText: "code snippet",
+          captionText: "This is the solution I came up with and handed off to the dev team.",
         }}
       />
 

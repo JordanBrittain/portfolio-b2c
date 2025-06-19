@@ -4,6 +4,9 @@ import TextSection from "./TextSection";
 import ContentSection from "./ContentSection";
 import Footer from "./Footer";
 import ScrollToTop from "./ScrollToTop";
+import CaseHero from "./CaseHero";
+import splashImage from "./images/reports-splash.png";
+import CSDetailsSection from "./CSDetailsSection";
 
 function ReportsCS() {
     return (
@@ -11,35 +14,25 @@ function ReportsCS() {
         <PageContainer>
         <ScrollToTop />
         <Navigation />
-
-<TextSection
-  title="Overview"
-  copy={["In 2024, Siemens hired me to help them go from zero to one on a software product that helps their clients manage consumption of Siemens’ EDA products. These products are used to design integrated circuits, and access to them operates on a complex credit system. All of the analysis and accounting of these credits was being done on spreadsheets, but this was becoming unsustainable as Siemens EDA division began to scale."]}
-  
+        <CaseHero
+title={"Siemens: Reporting Feature"}
+overline={"0 to 1 Reporting Feature"}
+subhead={"Siemens hired me to help them go from zero to one on a software product that helps their clients manage & monitor assets. I've intentionally obfuscated several details in this case study for the sake of discretion, but can talk about this project in more detail during an interview."}
+image={splashImage}
 />
 
-<TextSection
-  title="My Role"
-  copy={["I was brought on for my design system experience, with the goal of improving design/development collaboration. I eventually became the sole senior designer on the project and led end-to-end design of several major features, including the Analytics feature, which is one of the core features of the product."]}
-  chopped={true}
+<CSDetailsSection
+challenge={"Siemens’ clients needed visibility into how their assets were being used but the amount of data and variables made this analysis highly complex. They were doing this analysis via spreadsheets, but this was becoming unrealistic as Siemens' business models became more complex."}
+goal={"Design an MVP reporting tool that was powerful enough to support meaningful analysis but simple enough to be usable."}
+role={"I was brought on for my design system experience, with the goal of improving design/development collaboration. I eventually became the sole senior designer on the project and led end-to-end design of several major features, including the reports feature, which is one of the core features of the product."}
 />
 
-<TextSection
-  title="The Challenge"
-  copy={["Siemens’ clients needed visibility into how their credits were being used — by group, engineer, product, and time — but the amount of data and variables made this analysis highly complex. Our challenge was to design an analytics tool that was powerful enough to support meaningful analysis but simple enough to be usable."]}
-  chopped={true}
-/>
 
-<TextSection
-  title="Constraints"
-  copy={["No direct access to end customers. We relied on internal Siemens contacts as proxies.","Limited resources and time. The project operated more like a startup than an enterprise team.","Low design maturity. Many stakeholders were unfamiliar with UX best practices, which impacted how we received and worked with requirements."]}
-  chopped={true}
-/>
+
 
 <TextSection
   title="Process & Iterations"
-  copy={["We began with a prescriptive requirements document from business analysts, but it lacked clarity on the actual user problems. I initiated workshops with the BA team to unpack the \"why\" behind the requirements. We synthesized these learnings into a handful of “scenarios”, which helped the whole team align on the problems we were solving.","Our first iteration took inspiration from analytics tools like Mixpanel — giving users the ability to slice and dice data across multiple variables. However, stakeholder feedback highlighted that the feature was too complex for their immediate needs. We agreed to reduce the scope of our feature to focus on high-level insights, but also allow users to export raw data for deeper analysis in other tools."]}
-  chopped={true}
+  copy={["I began the project by initiating workshops with the BA team to unpack the \"why\" behind the requirements. We synthesized these learnings into a handful of “scenarios”, which helped the whole team align on the problems we were solving.","Our first iteration took inspiration from analytics tools like Mixpanel. It gave users the ability to slice and dice data across multiple variables. However, stakeholder feedback highlighted that the feature was too complex for their immediate needs. We agreed to reduce the scope of our feature to focus on high-level insights, but also allow users to export raw data for deeper analysis in other tools."]}
 />
 
 <ContentSection
@@ -68,11 +61,13 @@ function ReportsCS() {
   contentOne={{"type":"image","source":"/reports-iteration-2-group-a.png","alt":"N/A","caption":true,"captionText":"One of the “grandchild” pages."}}
 />
 
+<div className="mb-14 lg:mb-20 2xl:mb-32">
 <TextSection
   title="Results"
-  copy={["This was a zero-to-one project, focused on giving users their first real visibility into credit consumption. Prior to this software, clients had to analyze their usage manually via spreadsheets. So the goal was to simply establish a baseline feature for giving user’s some insights, which we accomplished.","Beyond delivering the initial analytics feature, we also established a flexible, modular system, enabling the team to quickly iterate and expand analytics capabilities based on user feedback."]}
+  copy={["This was a zero-to-one project, focused on giving users their first real visibility into credit consumption. Prior to this software, clients had to analyze their usage manually via spreadsheets. So the goal was to simply establish a baseline feature for giving user’s some insights, which we accomplished.","Beyond delivering the initial reporting feature, we also established a flexible, modular system for reports, enabling us to quickly iterate and expand the feature's capabilities based on user feedback."]}
   
 />
+</div>
 
 <Footer />
     </PageContainer>

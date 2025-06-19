@@ -5,6 +5,8 @@ import TextSection from "./TextSection";
 import ContentSection from "./ContentSection";
 import Footer from "./Footer";
 import ScrollToTop from "./ScrollToTop";
+import CSDetailsSection from "./CSDetailsSection";
+import splashImage from "./images/ds-rhythm.png";
 
 function DSCS() {
   return (
@@ -13,46 +15,23 @@ function DSCS() {
       <Navigation />
       
       <CaseHero
-        title="Increasing product team velocity with a design system."
-      />
+title={"FloSports: Design System"}
+overline={"Design System for Consumer Product"}
+subhead={"FloSports is a sports streaming & content company. Their offering is primarily delivered via a multi-platform app (iOS, Web, AppleTV, Android, etc.). In 2023 the company decided to migrate their consumer-facing product from Angular to React. I led the design system aspect of this transition."}
+image={splashImage}
+/>
 
-<ContentSection
-        style="single"
-        contentOne={{
-          type: "image",
-          source: "/ds-rhythm.png",
-          alt: "images of the onboarding xp",
-          caption: false,
-        }}
-      />
-
-<TextSection
-          title="The Backstory"
-          copy={[
-            "In early 2023, as FloSports was transitioning from Angular to React, we seized the opportunity to create a design system for our consumer-facing products – recognizing the significant productivity boosts it could offer to both design and engineering. My involvement began in the planning stages, and as the project progressed, I stepped into a lead role.",
-          ]}
-        />
-
-      
-        <TextSection
-          title="Why A Design System?"
-          copy={[
-            "For years, our design and engineering teams struggled with an outdated design system that was often the bottleneck in our process. We faced constant issues like design inconsistencies and lengthy, often difficult QA sessions. Our system was slowing us down, and we knew that our designs were useless if they couldn’t quickly move from Figma to the real product. Understanding that a robust design system is a crucial part of this process, our design and engineering teams set out to create a new, more effective design system.",
-          ]}
-          chopped={true}
-        />
-      
-
-
-
-
+<CSDetailsSection
+challenge={"There was a lot of room for improvement in our design -> dev handoff. Much of this was due to an old, outdated front-end system that did not match our Figma design system. The company's transition to React afforded us a great opportunity to rebuild our design system."}
+goal={"Create a design system both in code and in Figma that would enable us to rebuild our existing product with speed, but was also flexible enough to serve our future needs."}
+role={"My involvement began in the planning stages, and as the project progressed, I stepped into a lead role as the only designer on the project."}
+/>
 
       <TextSection
-        title="Setting Ourselves Up For Success"
+        title="Choosing a Stack"
         copy={[
-          "Creating the system from scratch would have been inefficient. We decided to leverage open-source libraries to expedite the process. After thorough research, we chose Tailwind for styling and Radix UI for basic components. This combination struck a balance between efficiency and flexibility.",
+          "Creating this system from scratch would've been very inefficient. We decided to leverage open-source libraries to expedite the process. After some research, we chose Tailwind for styling and Radix UI for the bones of the basic components. This combination struck a balance between efficiency and flexibility.",
         ]}
-        chopped={true}
       />
 
       <ContentSection
@@ -68,7 +47,7 @@ function DSCS() {
       <TextSection
         title="Figma Architecture"
         copy={[
-          "Our goal was a design system spanning all platforms (iOS, Android, Web, etc.). We opted for a multi-file Figma system, starting with a 'Tokens' file for basic elements (colors, typography, icons), followed by a 'Core Components' file for universal components, and finally, platform-specific files.",
+          "We needed a system that would span all of our platforms (iOS, Android, Web, etc.). So we opted for a multi-file Figma system, starting with a 'Tokens' file for basic elements (colors, typography, icons), followed by a 'Core Components' file for universal components, and finally, platform-specific files.",
         ]}
       />
 
@@ -86,7 +65,7 @@ function DSCS() {
       <TextSection
         title="Building The Tokens"
         copy={[
-          "During this phase, we created design tokens (typography, colors, etc.) and integrated closely with the engineering team. Our collaboration involved aligning our design elements with the engineering team's Tailwind implementation and actively participating in their sprint planning. This effort was key to ensuring a unified language between design and engineering.",
+          "During this phase, I created design tokens (typography, colors, etc.) and collaborated with the engineering team to ensure that the Tailwind config matched.",
         ]}
       />
 
@@ -110,9 +89,9 @@ function DSCS() {
       />
 
       <TextSection
-        title="Moving To Components"
+        title="Components & Docs"
         copy={[
-          "After establishing the tokens, my focus shifted to designing the global components within the design system. To ensure easy adoption by all team members, I developed comprehensive documentation that was accessible and user-friendly for both designers and developers. This approach not only facilitated smoother integration of the system but also fostered a more collaborative environment across our teams.",
+          "After establishing the tokens, my focus shifted to designing the global components within the design system. I created documentation to make the system accessible for both devs and designers.",
         ]}
       />
 
@@ -128,9 +107,9 @@ function DSCS() {
       />
 
       <TextSection
-        title="Driving Alignment"
+        title="Aligning Figma Components With React Components"
         copy={[
-          "A critical goal was to achieve a high degree of alignment between the Figma and React components. This alignment was not just aesthetic, but extended to the deeper aspects of their naming conventions and properties. This approach ensured a smoother workflow between designers and developers and significantly reduced the risk of discrepancies during implementation phases.",
+          "We wanted to achieve a high degree of alignment between the Figma and React components. Not just aesthetically, but also with their properties and values. This makes it much easier for the devs to match the exact configuration of the components that the designers hand-off.",
         ]}
       />
 
@@ -157,7 +136,7 @@ function DSCS() {
       <TextSection
         title="Getting In A Rhythm"
         copy={[
-          "The project gained momentum, leading to the creation of numerous components and a robust system. Things were finally beginning to take shape, and we were able to start building out a few pages with our new system.",
+          "Things began to take shape as we built more and more components. Eventually, we were able to build a few full pages with the components we'd created.",
         ]}
       />
 
@@ -189,17 +168,17 @@ function DSCS() {
 
       <div className="-mb-14 lg:-mb-20 2xl:-mb-32">
         <TextSection
-          title="A Small Setback"
+          title="Put On Hold"
           copy={[
-            "A couple months into the project, the business began facing pressing issues elsewhere, and reallocated engineering resources off of the design system project. This shift could have been a major roadblock, yet it turned out to be a testament to the resilience and utility of our new design system. Even without the complete engineering counterpart, the system brought significant improvements. It was not only more organized than its predecessor but also leveraged some of Figma's advanced features, like variable modes. These enhancements led to a noticeable uptick in our design team's efficiency.",
+            "A couple months into the project, the business decided to pause the migration to React. This was disappointing, but we still accomplished a lot and had a solid design system on the Figma side of things that we were able to continue using despite the absence of its front-end counterpart. The new Figma design system led to a noticeable uptick in our design team's efficiency.",
           ]}
         />
       </div>
 
       <TextSection
-        title="The Encore"
+        title="Continued Learning"
         copy={[
-          "I really enjoyed working on this project. The deeper I dove into these technologies, the more I realized that understanding them had the potential to magnify my impact as a designer. This led me to build my portfolio (this site) with React and Tailwind. Through this experience, I not only refined my existing skills but also gained hands-on experience with the languages and learned some more advanced concepts.",
+          "I really enjoyed working on this project so I started learning React on my own. Eventually, I was able to build my portfolio (this site) with React and Tailwind. This foundation of knowledge about React & design systems also helped me in future design system projects I worked on, where I was able to build on these skills. Check out my case study about a design system I built at Siemens if you'd like to see a more impressive project.",
         ]}
       />
 
@@ -219,7 +198,7 @@ function DSCS() {
         <TextSection
           title="Final Thoughts"
           copy={[
-            "Despite being deprioritized, the project was a success. The design system provided immediate benefits and prepared us for future developments. It also deepened my understanding of aligning design with development, a valuable asset for future projects.",
+            "Despite being deprioritized, the project was a success. The system provided some immediate benefits, and we were prepared if the migration were to be reprioritized.",
           ]}
         />
       </div>

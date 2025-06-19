@@ -3,20 +3,30 @@ import Button from "./Button";
 
 function CaseStudyTile({ imgSrc, title, overline, target }) {
   return (
-    <div className="flex flex-col py-16 lg:flex-row gap-4 lg:py-20 2xl:py-24 border-t border-slate-200">
+    <div className="w-full">
+    <Link to={target}>
+    <div className="flex flex-col py-4 lg:py-6 2xl:py-12 gap-4 lg:hover:bg-slate-100 transition-all px-8 lg:px-6 2xl:px-12 rounded duration-500 group">
+              
+                <div className="aspect-4/3 w-full rounded-lg border border-slate-200 overflow-hidden">
       <img
-        className="aspect-4/3 lg:w-3/5 rounded-lg border border-slate-200"
+      className="lg:group-hover:scale-110 animate transition-all duration-500"
         src={imgSrc}
       ></img>
-      <div className="flex flex-col gap-10 justify-between lg:w-80 2xl:w-96 mx-auto lg:-translate-y-5 lg:justify-center lg:gap-10">
-        <div className="flex flex-col gap-3">
-      <div className="text-lg lg:text-xl text-slate-700 font-normal 2xl:text-lg">{overline}</div>
-        <div className="text-lg text-slate-950 font-semibold lg:text-xl 2xl:text-3xl 2xl:leading-normal">{title}</div>
-        </div>
-        <Link to={target}>
-          <Button text="View case study" />
-        </Link>
       </div>
+      <div className="flex flex-row items-baseline justify-between">
+        <div className="flex flex-col gap-0 lg:gap-1 pt-0 lg:pt-4">
+      
+        <div className="text-lg lg:text-xl text-slate-950 font-semibold">{title}</div>
+        <div className="text-base text-neutral-500 font-normal">{overline}</div>
+      
+        </div>
+        <div className="opacity-0 hidden 2xl:flex lg:group-hover:opacity-100 text-base text-primary-500 transition-all duration-500">View Case Study →</div>
+        </div>
+
+
+     
+    </div>
+    </Link>
     </div>
   );
 }

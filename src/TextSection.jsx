@@ -6,12 +6,12 @@ function TextSection({ title, copy, chopped = false }) {
 
   return (
     <div className={containerClass}>
-      <div className="w-cs flex flex-col gap-2">
-        <h1 className="text-xl 2xl:text-2xl font-bold w-full text-slate-950">
+      <div className="w-cs flex flex-col gap-3">
+        <h1 className="text-xl 2xl:text-2xl font-bold w-full text-neutral-950">
           {title}
         </h1>
 
-        <div className="text-lg 2xl:text-xl 2xl:leading-8 font-normal text-slate-950 flex flex-col gap-4">
+        <div className="text-lg 2xl:text-xl 2xl:leading-8 font-normal text-neutral-950 flex flex-col gap-4">
           {copy.map((line, index) => (
             <p key={index}>{line}</p>
           ))}

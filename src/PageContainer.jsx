@@ -1,5 +1,5 @@
 function PageContainer({ children }) {
-    return <div className="w-full flex flex-col">
+    return <div id="nav" className="w-full pt-20 flex flex-col">
         {children}
     </div>;
 }

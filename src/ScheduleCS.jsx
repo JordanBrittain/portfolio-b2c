@@ -6,23 +6,39 @@ import ContentSection from "./ContentSection";
 import QuoteSection from "./QuoteSection";
 import Footer from "./Footer";
 import ScrollToTop from "./ScrollToTop";
+import splashImage from "./images/ds-rhythm.png";
+import CSDetailsSection from "./CSDetailsSection";
 
 function ScheduleCS() {
   return (
     <PageContainer>
       <ScrollToTop />
       <Navigation />
+
+
+
+
       <CaseHero
         title="FloSports Schedule & Scores"
-        description={[
-          "FloSports provides coverage and live streams for a wide range of sports, which can be accessed on various platforms including iOS and Android.",
-          "The apps feature a schedule that allows customers to stay informed about upcoming events, games, and matches for their favorite sports. The schedule was sufficient in the early days of the business, but FloSports was introducing thousands of new events to their offering and planned on eventually providing additional features such as live scores.",
-          "I was tasked with redesigning the schedule to support the influx of new events and accommodate future improvements.",
+        overline={"Mobile App Feature Redesign"}
+        subhead={[
+          "FloSports provides coverage and live streams for a wide range of sports, which can be accessed on various platforms including iOS and Android. The apps feature a schedule that allows customers to stay informed about upcoming events, games, and matches for their favorite sports. FloSports was growing, and was therefore introducing thousands of new events to their offering. I was tasked with redesigning the schedule to support the influx of new events.",
         ]}
+        image={splashImage}
       />
+
+<CSDetailsSection
+challenge={"There was a lot of room for improvement in our design -> dev handoff. Much of this was due to an old, outdated front-end system that did not match our Figma design system. The company's transition to React afforded us a great opportunity to rebuild our design system."}
+goal={"Create a design system both in code and in Figma that would enable us to rebuild our existing product with speed, but was also flexible enough to serve our future needs."}
+role={"My involvement began in the planning stages, and as the project progressed, I stepped into a lead role as the only designer on the project."}
+/>
+
+
+
+
       <TextSection
         title="Exploring the Possibilities"
-        copy="I began the project by conducting a high-level exploration of potential solutions. Following this exploration, I vetted the ideas with stakeholders and converged on a direction that we felt was promising."
+        copy={["I began the project by conducting a high-level exploration of potential solutions. Following this exploration, I vetted the ideas with stakeholders and converged on a direction that we felt was promising."]}
       />
 
       <ContentSection
@@ -39,7 +55,7 @@ function ScheduleCS() {
 
       <TextSection
         title="Validating the Designs"
-        copy="After settling on a direction, I proceeded to create a prototype and user-test the designs. The testing went great and we were able to catch and address some issues before moving to the development stage."
+        copy={["After settling on a direction, I proceeded to create a prototype and user-test the designs. The testing went great and we were able to catch and address some issues before moving to the development stage."]}
       />
 
       <ContentSection
@@ -55,7 +71,7 @@ function ScheduleCS() {
 
       <TextSection
         title="Final Designs - Browsing by Date"
-        copy="I designed features that let customers seamlessly navigate through time, whether they’re interested in what’s happening tomorrow, or what’s happening next month."
+        copy={["I designed features that let customers seamlessly navigate through time, whether they’re interested in what’s happening tomorrow, or what’s happening next month."]}
       />
 
       <ContentSection
@@ -80,7 +96,7 @@ function ScheduleCS() {
 
       <TextSection
         title="Event List"
-        copy="I designed the list components to prioritize critical event information while also ensuring they were uncluttered and easy to scan."
+        copy={["I designed the list components to prioritize critical event information while also ensuring they were uncluttered and easy to scan."]}
       />
 
       <ContentSection
@@ -105,7 +121,7 @@ function ScheduleCS() {
 
       <TextSection
         title="Filtering and Searching"
-        copy="We implemented filters and a search feature in order to help customers get to the specific event or subset of events they’re interested in."
+        copy={["We implemented filters and a search feature in order to help customers get to the specific event or subset of events they’re interested in."]}
       />
 
       <ContentSection
@@ -121,7 +137,7 @@ function ScheduleCS() {
 
       <TextSection
         title="Vision for the Future"
-        copy="Integrating scores into the schedule was not within the scope of the first phase of the project. However, we knew this was something our customers would love, and that we eventually wanted to do. So, I did some exploration to envision what that integration might look like."
+        copy={["Integrating scores into the schedule was not within the scope of the first phase of the project. However, we knew this was something our customers would love, and that we eventually wanted to do. So, I did some exploration to envision what that integration might look like."]}
       />
 
       <ContentSection
@@ -138,7 +154,7 @@ function ScheduleCS() {
 
 <TextSection
         title="Results"
-        copy="We saw great feedback from the user testing sessions, followed by positive increases in a few key metrics after launching. More importantly, we laid the groundwork for future, high-impact improvements."
+        copy={["We saw great feedback from the user testing sessions, followed by positive increases in a few key metrics after launching. More importantly, we laid the groundwork for future, high-impact improvements."]}
       />
 
       <ContentSection

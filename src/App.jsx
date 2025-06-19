@@ -13,47 +13,68 @@ function App() {
       <Navigation />
       <HeroSection />
 
-      <div id="work" className="px-site w-full flex flex-col pb-32 lg:pb-40">
+      <div
+        id="work"
+        className="px-0 lg:px-site 2xl:px-40 w-full flex flex-col gap-4 pb-20 lg:pb-40"
+      >
+        <div className="text-base lg:text-lg text-neutral-500 mx-8 lg:mx-6 2xl:mx-12 py-3 lg:py-4 border-b border-neutral-200">Featured work</div>
+        <div className="flex flex-col gap-4 pt-0 lg:pt-0 lg:gap-0 lg:flex-row">
+          <CaseStudyTile
+            imgSrc="/reports-splash.png"
+            title="Siemens: Reporting Feature"
+            overline="0 to 1 Reporting Feature"
+            target="reports-cs"
+          />
 
-      
-      <CaseStudyTile
-          imgSrc="/reports-splash.png"
-          title="Reports"
-          overline="Reports Feature Design"
-          target="reports-cs"
-        />
-      
-      <CaseStudyTile
-          imgSrc="/cepds-thumb.png"
-          title="CEP Design System."
-          overline="Onboarding Flow"
-          target="cep-ds-cs"
-        />
+          <CaseStudyTile
+            imgSrc="/cepds-thumb.png"
+            title="Siemens: Design System"
+            overline="Enterprise Software Design System"
+            target="cep-ds-cs"
+          
+          />
+
+
+        </div>
+
+        <div className="text-base lg:text-lg text-neutral-500 mx-8 mt-4 lg:mt-8 lg:mx-6 2xl:mx-12 py-3 lg:py-4 border-b border-neutral-200">Other work</div>
+
+        <div className="flex flex-col gap-4 pt-0 lg:pt-0 lg:gap-0 lg:flex-row">
+       
+        <CaseStudyTile
+            imgSrc="/ia-thumb.png"
+            title="MileSplit: Information Architecture"
+            overline="Information Architecture Redesign"
+            target="information-architecture-cs"
+          />
 
 <CaseStudyTile
-          imgSrc="/ia-thumb.png"
-          title="Increasing customer LTV through intuitive information architecture."
-          overline="Information Architecture"
-          target="information-architecture-cs"
-        />
+            imgSrc="/ds-thumb.png"
+            title="FloSports: Design System"
+            overline="Consumer App Design System"
+            target="design-system-cs"
+          />
 
-        <CaseStudyTile
-          imgSrc="/mc-thumb.png"
-          title="Making it cheaper to acquire customers by simplifying an onboarding process."
-          overline="Onboarding Flow"
-          target="meet-creation-cs"
-        />
+          <CaseStudyTile
+            imgSrc="/mc-thumb.png"
+            title="Milesplit: Onboarding"
+            overline="Onboarding Flow"
+            target="meet-creation-cs"
+          />
 
 
-        <CaseStudyTile
-          imgSrc="/ds-thumb.png"
-          title="Increasing product team velocity with a design system."
-          overline="Design System"
-          target="design-system-cs"
-        />
+
+
+
+
+          </div>
+
+<div className="flex flex-row">
+ 
+
+        </div>
       </div>
-
-      <Footer />
+      <Footer/>
     </PageContainer>
   );
 }

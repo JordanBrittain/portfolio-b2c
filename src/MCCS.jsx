@@ -6,39 +6,36 @@ import ContentSection from "./ContentSection";
 import Footer from "./Footer";
 import ScrollToTop from "./ScrollToTop";
 import HeaderSection from "./HeaderSection";
+import CSDetailsSection from "./CSDetailsSection";
+import splashImage from "./images/mc-splash.png";
+
 
 function MCCS() {
   return (
     <PageContainer>
       <ScrollToTop />
       <Navigation />
-      <CaseHero title="Making it cheaper to acquire customers by simplifying an onboarding process." />
 
-      <ContentSection
-        style="single"
-        contentOne={{
-          type: "image",
-          source: "/mc-splash.png",
-          alt: "N/A",
-          caption: false,
-        }}
-      />
+      <CaseHero
+title={"MileSplit: Onboarding"}
+overline={"Onboarding Flow"}
+subhead={"Milesplit is a vertical software product for people who host track & field meets. I designed the onboarding flow of the product to be more approachable in order to bring down our customer acquisition cost (CAC) and help us scale."}
+image={splashImage}
+/>
 
-      <TextSection
-        title="The Product & Problem"
-        copy={[
-          "MileSplit is a vertical software product that simplifies hosting track & field meets. The first step in using the software is setting up a meet, which is a complex process that involves the configuration of dates, registration timelines, divisions, events, rules, and more.",
-          "New customers relied on our customer success team to help them through this process. This solution quickly became unsustainable as the business experienced a period of rapid growth. ",
-          "Our customer success team was swamped –  we needed to make the onboarding process easier for our customers.",
-        ]}
-      />
+      <CSDetailsSection
+challenge={"Setting up a track & field meet is inherently complex, and our sales team was basically doing this process for our new customers. This was becoming a bottleneck as we tried to grow and acquire new customers."}
+goal={"Create a great onboarding experience so that the software is more 'self-serve', lightening the burden on our sales team and enabling us to scale."}
+role={"I was the lead and only designer on this project. I worked alongside a project manager, a few engineers, and collaborated with our sales team throughout the process."}
+/>
+
+
 
       <TextSection
-        title="Digging In"
+        title="Understanding the Problem"
         copy={[
-          "I had a series of conversations with our customer success team to understand why our customers couldn’t independently set up meets.",
+          "I kicked off this project by having a few conversations with our sales team to better understand why our customers couldn’t independently set up meets.",
         ]}
-        chopped={true}
       />
 
       <ContentSection
@@ -57,8 +54,8 @@ function MCCS() {
         title="The Main Issue"
         copy={[
           "Customers primarily struggled with creating divisions and events.",
-          "Divisions categorize participants by skill level—such as Varsity, Junior Varsity, and Freshman—while events are competitions like the 100m dash and shot put.",
-          "The complexity of setting up these components overwhelmed many customers, and the current product experience was not cutting it. We were throwing our customers into the deep end, and they were calling customer success for help.",
+          "Divisions are used to categorize participants by skill (e.g. Varsity, Junior Varsity, Freshman, etc.). Events are competitions like the 100m dash, javelin, 1600m run, etc.",
+          "Setting up divisions and events in the software is where most new customers gave up. Which made sense, because we were just throwing them in to the software and hoping they'd figure it out.",
         ]}
       />
 
@@ -73,12 +70,11 @@ function MCCS() {
       />
 
       <TextSection
-        title="Telling The Story"
+        title="Getting Buy-in"
         copy={[
-          "I went and shared this story with the immediate team, adjacent stakeholders, and leadership. ",
-          "The story of the first-time customer who struggled to set up their divisions and events because of our confusing software. The story of our customer success team that was swamped from the onslaught of tickets. The story of our astronomical customer acquisition costs that had no signs of lowering and was hurting the bottom line of our business.",
-          "It resonated.",
-          "The organization was eager to remedy the situation, and I had the support to embark on finding a solution.",
+          "Everyone on the immediate team was certain that this was a problem we needed to solve, but we didn't quite have buy-in from leadership yet.",
+          "The product manager and I put together a quick deck illustrating the problem and highlighting how it affected some key metrics, like CAC.",
+          "We took this presentation to some key leaders and pleaded our case. We were successful and got the green light to move forward on the project.",
         ]}
       />
 
@@ -97,7 +93,7 @@ function MCCS() {
       <TextSection
         title="Finding A Solution"
         copy={[
-          "I explored solutions and vetted them along the way with the appropriate stakeholders. Eventually, I landed on a direction that felt promising. I created a quick prototype to do some task-based testing on with new customers, which led to valuable insights that influenced the final direction of the designs.",
+          "I explored solutions and vetted them along the way with the PM and sales team. Eventually, I landed on a direction that felt promising. I created a quick prototype to do some task-based testing with new customers.",
         ]}
       />
 
@@ -109,7 +105,7 @@ function MCCS() {
           alt: "N/A",
           caption: true,
           captionText:
-            "I used old fashioned pencil and paper to rapidly thinking through solutions.",
+            "I used pencil and paper to rapidly think through solutions.",
         }}
       />
 
@@ -138,8 +134,8 @@ function MCCS() {
       <TextSection
         title="Breaking Things Down"
         copy={[
-          "Customers were intimidated by the complexity of the existing product, so I broke the process down into handful of simple steps.",
-          "To keep the experience approachable, non-essential functionality was only revealed when asked for.",
+          "Customers were intimidated by the complexity of the existing product, so I broke the process down into a handful of simple steps.",
+          "To keep the experience approachable, non-essential functionality was only disclosed when asked for by the user.",
         ]}
       />
 
@@ -210,7 +206,7 @@ function MCCS() {
       <TextSection
         title="Giving Customers Power"
         copy={[
-          "In the prior product experience, customers had to switch from page to page in order to edit advanced event settings. The new designs made this process much easier. All of the events and their settings were revealed on a single page, allowing the customer to edit them from a single view.",
+          "In the prior product experience, customers had to switch from page to page in order to edit advanced event settings. The new designs made this process much easier. All of the events and their settings were revealed on a single page, allowing the customer to edit them from a single data table.",
         ]}
       />
 
@@ -222,14 +218,14 @@ function MCCS() {
           alt: "N/A",
           caption: true,
           captionText:
-            "The advanced event settings page where all of the events and their setting are revealed.",
+            "The advanced event settings page where all of the events and their settings are revealed.",
         }}
       />
 
       <TextSection
         title="Eliminating Grunt Work"
         copy={[
-          "The existing experience was monotonous – customers had to do tons of time-consuming creation and editing. To address this, I introduced a step where the customer could choose a template that would pre-populate the divisions and events in their meet, saving them a ton of time.",
+          "In the existing experience, customers had to do tons of time-consuming creation and editing. To address this, I introduced a step where the customer could choose a template that would pre-populate the divisions and events in their meet, saving them a ton of time.",
         ]}
       />
 
@@ -248,8 +244,8 @@ function MCCS() {
       <TextSection
         title="The Results"
         copy={[
-          "We didn’t have the infrastructure to quantitatively measure the results of the new design, but there was an obvious reduction in the demand on customer success, and an increase in the amount of organic onboarding.",
-          "Our onboarding experience was much more intuitive, resulting in a lower customer acquisition cost that allowed us to expand into new markets with more economic efficiency. ",
+          "We didn’t have the infrastructure to quantitatively measure the results of the new design, but there was an obvious reduction in the demand on our customer success & sales team, and an increase in the amount of organic onboarding.",
+          "It was apparent that this new onboarding design made the experience much more intuitive & approachable. This let us scale without worrying that our onboarding experience was holding us back.",
         ]}
       />
       </div>
