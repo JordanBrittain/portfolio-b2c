@@ -20,7 +20,7 @@ function HeroSection() {
                     <div className="text-base lg:text-lg text-neutral-700">Jordan Brittain</div>
                 </div>
             <h1 className={`font-display w-full self-center text-neutral-950 font-bold lg:font-semibold text-3xl lg:text-6xl lg:leading-tight leading-tight 2xl:text-7xl 2xl:leading-tight text-center transition-all duration-1000 transform ${hasLoaded ? 'opacity-100 translate-y-0 blur-0 scale-100 delay-300' : 'opacity-0 translate-y-4 blur-sm scale-90'}`}>
-            End-to-end product designer specializing in enterprise software.
+            End-to-end product designer specializing in enterprise software & design systems.
             </h1>
             <p className={`text-lg leading-normal lg:leading-normal lg:text-xl text-zinc-700 text-center w-full 2xl:pt-2 transition-all duration-1000 transform ${hasLoaded ? 'opacity-100 translate-y-0 blur-0 scale-100 delay-700' : 'opacity-0 translate-y-4 blur-sm scale-90'}`}>Currently designing software at Siemens Digital Industries. 🌿 💡 🚀</p>
             </div>
