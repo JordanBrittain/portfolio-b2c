@@ -4,6 +4,8 @@ import HeroSection from "./HeroSection";
 import CaseStudyTile from "./CaseStudyTile";
 import Footer from "./Footer";
 import ScrollToTop from "./ScrollToTop.jsx";
+import { Analytics } from '@vercel/analytics/react';
+
 
 function App() {
   return (
@@ -75,7 +77,9 @@ function App() {
         </div>
       </div>
       <Footer/>
+      <Analytics />
     </PageContainer>
+    
   );
 }
 
